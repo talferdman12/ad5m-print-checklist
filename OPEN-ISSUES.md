@@ -135,6 +135,7 @@ Problems that have been seen but not yet fixed. When one is fixed, move the fix 
 - **Seen (2026-11-26/27 and 2026-11-27, 25-housing plates):** after the print finished, `watch_print.sh` kept running. On 27 Nov the printer reported PAUSED after the finish, so the watcher waited as if for a colour swap; when the owner then took the parts off, Haiku saw an empty plate twice and the watcher pushed "PROBLEM: plate is empty" at 17:53. The night before it ran on until its time limit.
 - **Cause:** the watcher only looked for "PAUSED" in `ff.py status` and relied on Haiku saying FINISHED twice.
 - **Fix (2026-11-27):** the watcher now reads the 8898 status every round and stops when it is completed, cancelled or ready, or when the printer is no longer BUILDING; only BUILDING + PAUSED counts as a pause. To confirm on the next print's finish.
+- **2026-11-30 (blue housing plate 3):** a new way to stop early: at 01:21 (35 %) a failed status read ("State : ? / ?" while phone 1 was dropping) counted as "no longer BUILDING" and the watcher quit. Fixed: unknown reads are ignored, and two real non-printing reads in a row are needed. The finish itself was not tested this time (the watcher had been stopped while phone 1 was off); confirm on the next print.
 
 ## 18. Recorder push pictures not saved (permission denied) — CLOSED 2026-11-29
 - **Seen (2026-11-28 21:16, doorbell prototype):** printcam logged `push: picture not saved ([Errno 13] Permission denied: '/opt/homeassistant/config/www/printcam-preview-.../notify/...jpg')` and sent the Started push without its picture.
@@ -151,4 +152,4 @@ Problems that have been seen but not yet fixed. When one is fixed, move the fix 
 - **Seen:** 2026-11-28 (IP Webcam stopped, port refused) and 2026-11-29 16:06–16:32 during keycap plate 2 (no route to host: off the network). Phone 2 has been off the network since at least 2026-11-28.
 - **Likely cause:** the torch is on for the whole print and the phone may not be charging fast enough, or Android stops IP Webcam / Wi-Fi to save power.
 - **Next step:** check phone 1 stays on its charger with the torch on (battery level from `ff.py phone phone1`), turn off battery optimisation for IP Webcam and keep Wi-Fi on during sleep; bring phone 2 back.
-
+- **2026-11-29/30 overnight (blue housing plate 3):** worse: drops at 01:20 (50 s), 01:26 (30 s), 02:21–02:32, and from 04:11 to the end of the print (06:04 and after). At 06:04 the phone answered ping again but IP Webcam refused connections, so the app had stopped, not just Wi-Fi. No finish picture. The watcher now waits 5 minutes before a camera push (short drops no longer wake the owner).
