@@ -510,3 +510,14 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - What did not: phone 1 kept dropping off Wi-Fi (open issue 20), so the end of the print and the finish photo were not seen; phone 2 still offline. The watcher took a failed status read as "print ended" (fixed: unknown reads are ignored and two real non-printing reads are needed) and sent a camera push on every short drop (fixed: only after 5 minutes down, at most every 30 minutes); new switch `QUIET_START=1` restarts it mid-print without a push.
 - Photos, recording, logs: `prints/records/photos/20261130_blue_housings_v2_plate3_at62pct_last_picture.jpg` (03:50); recording "C KIDS housings 25 blue v2 plate 3 - Blue PETG Lite 13" (marked OK; camera gaps); watcher logs `prints/records/watch_20261129-2118.log`, `watch_20261130-0122.log`, `watch_20261130-0127.log`
 
+### 2026-11-30 10:54–19:41 — C KIDS clicker housings, 25 blue v2 plate 4 (identical reprint, started from the printer's screen) — OK
+- File: `keyclicker_housings_25_blue_petg_v2.gcode` (already on the printer; 25 housings, estimate 9 h 07 min, 190.6 g)
+- Spool: 13, Blue PETG Lite (Slic3D), about 420 g before this plate
+- Settings: same as plates 1–3 (240 / 240 °C, bed 75, 0.2 mm, no brim, scarf seam, lift 0.8, travel acceleration 4000, PA 0.05, fan 30–50 %, 5 × 5 measurement, prime pad)
+- Changed since the last print with this spool: nothing
+- What happened: the owner started it from the printer's own screen at about 10:54 after taking plate 3 off (asked afterwards whether it was the right file: yes). Recording started by me at 10:55, so the first Started push said "NOT recording" and a second one 30 s later said "recording on". Both phones were off (phone 1 on Wi-Fi but IP Webcam stopped since about 04:11; the owner chose not to restart it), so the whole print was followed only by printer status: 140 °C held through measuring, 240 °C by about 11:16, layer 3 at 11:22. Halfway push 16:40, Finished push 19:41 (printer: 8 h 41 min), both without pictures.
+- Result: complete according to the printer; nothing seen on camera. In-hand count to come from the owner.
+- What worked: the file a fourth time; starting from the screen works with printcam (pushes, recording).
+- What did not: no camera at all (open issue 20), so no first layer check, no watcher and no finish photo (checklist steps skipped by the owner's choice).
+- Photos, recording, logs: none (no camera); recording "C KIDS housings 25 blue v2 plate 4 - Blue PETG Lite 13" (marked OK, no video)
+
