@@ -521,3 +521,14 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - What did not: no camera at all (open issue 20), so no first layer check, no watcher and no finish photo (checklist steps skipped by the owner's choice).
 - Photos, recording, logs: none (no camera); recording "C KIDS housings 25 blue v2 plate 4 - Blue PETG Lite 13" (marked OK, no video)
 
+### 2026-11-30 19:44 – 2026-12-01 03:09 — C KIDS clicker housings, 25 blue v2 plate 5 (identical reprint from the printer's screen, low spool, speed 150 %) — OK
+- File: `keyclicker_housings_25_blue_petg_v2.gcode` (already on the printer; 25 housings, estimate 9 h 07 min, 190.6 g)
+- Spool: 13, Blue PETG Lite (Slic3D), about 230 g before this plate (not weighed): only just enough
+- Settings: same file as plates 1–4, but the printer's speed setting was **150 %** (`printSpeedAdjust` 150 read from the printer after the finish; plates 1–4 ran at 100 %)
+- Changed since the last print with this spool: speed 150 % on the printer's screen (not in the file)
+- What happened: the owner started it from the printer's screen at about 19:44 and asked how they would know if the spool ran out. Answer: the AD5M's runout sensor pauses the print; printcam does not push on a pause, so a small background alert (BUILDING + PAUSED twice → push) ran all night. It never fired. Started pushes 19:44 ("NOT recording") and 19:46 ("recording on"), Halfway 00:56, Finished 03:09 (printer: 7 h 22 min), all through Home Assistant, no pictures. No camera all print (phone 1 IP Webcam stopped, phone 2 off the network), so no watcher.
+- Result: complete according to the printer (111/111 layers, no pause). Not seen on camera. In hand, check the tops of the last housings are complete (the spool was close to empty) and that 150 % did not roughen the walls.
+- What worked: 150 % cut the time from 8 h 41 to 7 h 22 (−15 %, not −33 %: the acceleration and flow limits cap it); the runout alert as a safety net.
+- What did not: no camera again (open issue 20). Speed was changed without a record of who or why; quality at 150 % not yet checked.
+- Photos, recording, logs: none (no camera); recording "C KIDS housings 25 blue v2 plate 5 - Blue PETG Lite 13 (low spool)" (marked OK, no video)
+
