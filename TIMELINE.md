@@ -521,14 +521,14 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - What did not: no camera at all (open issue 20), so no first layer check, no watcher and no finish photo (checklist steps skipped by the owner's choice).
 - Photos, recording, logs: none (no camera); recording "C KIDS housings 25 blue v2 plate 4 - Blue PETG Lite 13" (marked OK, no video)
 
-### 2026-11-30 19:44 – 2026-12-01 03:09 — C KIDS clicker housings, 25 blue v2 plate 5 (identical reprint from the printer's screen, low spool, speed 150 %) — OK
+### 2026-11-30 19:44 – 2026-12-01 03:09 — C KIDS clicker housings, 25 blue v2 plate 5 (identical reprint from the printer's screen, low spool, speed 150 %) — FAILED: spool ran out, printer carried on without plastic
 - File: `keyclicker_housings_25_blue_petg_v2.gcode` (already on the printer; 25 housings, estimate 9 h 07 min, 190.6 g)
 - Spool: 13, Blue PETG Lite (Slic3D), about 230 g before this plate (not weighed): only just enough
 - Settings: same file as plates 1–4, but the printer's speed setting was **150 %** (`printSpeedAdjust` 150 read from the printer after the finish; plates 1–4 ran at 100 %)
 - Changed since the last print with this spool: speed 150 % on the printer's screen (not in the file)
 - What happened: the owner started it from the printer's screen at about 19:44 and asked how they would know if the spool ran out. Answer: the AD5M's runout sensor pauses the print; printcam does not push on a pause, so a small background alert (BUILDING + PAUSED twice → push) ran all night. It never fired. Started pushes 19:44 ("NOT recording") and 19:46 ("recording on"), Halfway 00:56, Finished 03:09 (printer: 7 h 22 min), all through Home Assistant, no pictures. No camera all print (phone 1 IP Webcam stopped, phone 2 off the network), so no watcher.
-- Result: complete according to the printer (111/111 layers, no pause). Not seen on camera. In hand, check the tops of the last housings are complete (the spool was close to empty) and that 150 % did not roughen the walls.
-- What worked: 150 % cut the time from 8 h 41 to 7 h 22 (−15 %, not −33 %: the acceleration and flow limits cap it); the runout alert as a safety net.
-- What did not: no camera again (open issue 20). Speed was changed without a record of who or why; quality at 150 % not yet checked.
+- Result: **failed.** The owner found the plate in the morning: the spool had run out "ages ago" and the printer just carried on to the end with no plastic, then reported the print as complete (111/111 layers, status completed, no pause). All 25 housings unfinished; the owner counts the batch as waste. My first record (this entry, marked OK at 03:10) was wrong: it was based only on the printer saying "completed".
+- What worked: nothing usable. (150 % cut the printer's time from 8 h 41 to 7 h 22, but that time includes printing with no plastic.)
+- What did not: **the printer does not stop when a spool runs out.** I told the owner it would pause on runout and set an alert for a pause that never came. Likely reason: the filament end is fixed to the spool's core, so it never leaves the runout sensor; the extruder just stops pulling it through and the printer cannot tell. The spool's remaining weight (about 230 g) was an estimate from file weights, never weighed, against a 191 g job: no margin. With no camera (open issue 20) nobody could see the extrusion stop. The printer's "completed" status says nothing about whether plastic came out. New open issue 21.
 - Photos, recording, logs: none (no camera); recording "C KIDS housings 25 blue v2 plate 5 - Blue PETG Lite 13 (low spool)" (marked OK, no video)
 

@@ -2,6 +2,11 @@
 
 Every change to the checklist is recorded here with the reason for it.
 
+## 2026-12-01 — Weigh part-used spools; the printer does not stop on runout
+
+- Green light, filament item: a spool that is not new is weighed (minus the empty spool) and must hold the job's weight plus 25 %, or another spool is used. Added the warning that the printer carries on with no plastic when a spool runs out and still reports the print complete.
+- Reason: blue housing plate 5 (2026-11-30/12-01) ran out partway on an unweighed spool estimated at about 230 g for a 191 g job; the printer never paused and all 25 housings were lost (open issue 21).
+
 ## 2026-11-27 — The PETG settings that printed two perfect plates, written into the checklist
 
 - Material Table, PETG row: pressure advance 0.05 (was "not tested"; used on every PETG print since 2026-11-20 with clean line starts), nozzle 240 °C, fan off on the first layer, retraction 1.2 mm at 35 mm/s with a 3 mm wipe, flow limit 13 mm³/s.
