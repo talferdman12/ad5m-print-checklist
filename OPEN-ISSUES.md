@@ -166,3 +166,8 @@ Problems that have been seen but not yet fixed. When one is fixed, move the fix 
 - **Seen:** 2026-12-02, keycap plate 3: at the M25 stop (13:28, 84 %) printcam pushed "Print ended (pause)"; on resume (14:53) it pushed "Started" and "Halfway at 84 %" again.
 - **Effect:** confusing pushes; the swap push itself has to come from a separate script.
 - **Next step:** in printcam on cortex, treat BUILDING + PAUSED as a pause (push "Paused: swap the colour / check the printer"), not as an end, and don't re-send Started/Halfway on resume.
+
+## 23. White spool 11 tangled mid-print
+- **Seen:** 2026-12-02, keycap plate 4, at about 80 % (21:19): the filament tangled and the plate was ruined; cancelled by the owner.
+- **Cause:** not yet known (a crossed loop on the spool from a loose end after an unload is the usual cause). No camera, so it was not caught early.
+- **Next step:** when unloading, keep the loose end clipped into the spool's edge hole; before the next prints on spool 11, unwind a few turns and check for crossed loops.

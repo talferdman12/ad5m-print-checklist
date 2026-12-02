@@ -542,3 +542,14 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - What worked: the v2 keycap file again; the swap push from a small status script.
 - What did not: no camera again (issue 20). printcam reported the M25 pause as "Print ended (pause)" and the resume as a new "Started" plus a "Halfway at 84 %" (new open issue 22).
 - Photos, recording, logs: none (no camera); recording "C KIDS keycap plate 3 - 35 caps red letters - White PETG Lite 11 + Red 12" (auto-stopped, no video)
+
+### 2026-12-02 16:42–21:19 — C KIDS keycap plate 4: 35 raised caps, red letters — FAILED: filament tangled, cancelled at 80 %
+- File: `keycaps_ckids_raised_35_v2_RED_letters.gcode` (35 caps, 5 h 41 min, 71.8 g, M25 stop for the letters)
+- Spool: 11, White PETG Lite (Slic3D); red 12 waiting for the letters
+- Settings: same as keycap plates 2 and 3
+- Changed since the last print with these spools: nothing
+- What happened: the owner gave the full green light; sent 16:42. No camera (issue 20). Halfway push 19:22. The white filament tangled on the spool; the owner found the plate ruined and cancelled from the printer's screen at 21:19 (80 %, a few layers before the M25 swap). The owner restarted the same file at once (21:21, plate 4b).
+- Result: failed, all 35 caps lost (owner).
+- What worked: nothing on this plate.
+- What did not: a tangle on spool 11, not seen because there was no camera; the green light's "turns freely with no tangles or snags" check does not catch a tangle that forms further in. Open issue 23.
+- Photos, recording, logs: none (no camera); recording "C KIDS keycap plate 4 - 35 caps red letters - White PETG Lite 11 + Red 12" (marked cancelled)
