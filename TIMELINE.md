@@ -532,3 +532,13 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - What did not: **the printer does not stop when a spool runs out.** I told the owner it would pause on runout and set an alert for a pause that never came. Likely reason: the filament end is fixed to the spool's core, so it never leaves the runout sensor; the extruder just stops pulling it through and the printer cannot tell. The spool's remaining weight (about 230 g) was an estimate from file weights, never weighed, against a 191 g job: no margin. With no camera (open issue 20) nobody could see the extrusion stop. The printer's "completed" status says nothing about whether plastic came out. New open issue 21.
 - Photos, recording, logs: none (no camera); recording "C KIDS housings 25 blue v2 plate 5 - Blue PETG Lite 13 (low spool)" (marked OK, no video)
 
+### 2026-12-02 09:22–15:22 — C KIDS keycap plate 3: 35 raised caps, red letters — complete per the printer (not seen; owner's count to come)
+- File: `keycaps_ckids_raised_35_v2_RED_letters.gcode` (35 caps, estimate 5 h 41 min, 71.8 g, M25 stop for the letter colour)
+- Spool: 11, White PETG Lite (Slic3D), and 12, Red PETG Lite (Slic3D) for the letters; both off the printer since 2026-11-29 evening (about 3 days, storage not given: the limit for PETG)
+- Settings: same as keycap plate 2 (240 / 240 °C, bed 75, 0.2 mm, 5 mm brims, lift 0.8, travel acceleration 4000, avoid crossing walls, 5 × 5 measurement, PA 0.05, fan 30–50 %, prime pad)
+- Changed since the last print with these spools: nothing
+- What happened: the owner said "just print" when asked how the spools were stored, then gave the green light (white loaded, plate cleaned with glue stick, nozzle tip cleared, nothing blowing). Sent 09:22. Both cameras off (phone 1 IP Webcam stopped, phone 2 off the network), so no first layer check: the owner was asked to look. Nozzle 240 / bed 75 at layer 2 by 09:31. Halfway push 11:40. M25 stop 13:28 (84 %): my swap alert pushed at 13:29; the owner loaded red and resumed 14:53 (85 min wait). Finished 15:22 (printer: 4 h 29 min printing). The owner took the plate off before 16:33. Recording auto-stopped 16:35 (estimate too short for the swap wait).
+- Result: complete according to the printer; not seen on camera. In-hand count to come.
+- What worked: the v2 keycap file again; the swap push from a small status script.
+- What did not: no camera again (issue 20). printcam reported the M25 pause as "Print ended (pause)" and the resume as a new "Started" plus a "Halfway at 84 %" (new open issue 22).
+- Photos, recording, logs: none (no camera); recording "C KIDS keycap plate 3 - 35 caps red letters - White PETG Lite 11 + Red 12" (auto-stopped, no video)

@@ -161,3 +161,8 @@ Problems that have been seen but not yet fixed. When one is fixed, move the fix 
 - **Settings in use:** `keyclicker_housings_25_blue_petg_v2.gcode` (191 g), started from the printer's screen, speed 150 %. No camera (issue 20).
 - **Cause:** (1) the AD5M did not pause on runout, so it cannot be relied on. Likely because the filament end is fixed to the spool's core and never leaves the sensor. (2) The spool's remaining weight was estimated from file weights (about 230 g), never weighed, against a 191 g job: no margin, and the estimate was wrong. (3) No camera, so nobody saw extrusion stop. (4) The agent told the owner the printer would pause on runout, and recorded the print as OK from the printer's "completed" status alone.
 - **Fix:** the green light's filament check now requires weighing any spool that may be short and never starting a job without a clear margin (README, green light item 1). A print is only recorded OK after it is seen on camera or in hand. Prove with the next print on a part-used spool.
+
+## 22. printcam treats a planned M25 swap as the end of the print
+- **Seen:** 2026-12-02, keycap plate 3: at the M25 stop (13:28, 84 %) printcam pushed "Print ended (pause)"; on resume (14:53) it pushed "Started" and "Halfway at 84 %" again.
+- **Effect:** confusing pushes; the swap push itself has to come from a separate script.
+- **Next step:** in printcam on cortex, treat BUILDING + PAUSED as a pause (push "Paused: swap the colour / check the printer"), not as an end, and don't re-send Started/Halfway on resume.
