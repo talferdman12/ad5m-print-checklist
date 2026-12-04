@@ -553,3 +553,31 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - What worked: nothing on this plate.
 - What did not: a tangle on spool 11, not seen because there was no camera; the green light's "turns freely with no tangles or snags" check does not catch a tangle that forms further in. Open issue 23.
 - Photos, recording, logs: none (no camera); recording "C KIDS keycap plate 4 - 35 caps red letters - White PETG Lite 11 + Red 12" (marked cancelled)
+
+### 2026-12-02 21:21 and 23:14 — keycap plate 4 reruns from the network that never printed
+- 21:21: sent by me after the tangled plate 4; the printer sat in HOMING for about two hours without heating. I did not check that it got past homing (now always checked: status read every 15 s until the nozzle is at 240 °C and layers are counting, plus a 25-minute stall push). The owner restarted the printer at about 23:12.
+- 23:14: sent again; bed heated and it reached the bed measurement, then the owner cancelled it at 23:20 and started the same file from the printer's screen at 23:22 (next entry).
+- Nothing printed either time; recordings marked cancelled.
+
+### 2026-12-02 23:22 – 2026-12-03 09:33 — C KIDS keycap plate 4c: 35 raised caps, red letters (started from the screen) — complete per the printer
+- File: `keycaps_ckids_raised_35_v2_RED_letters.gcode` (already on the printer)
+- Spool: 11, White PETG Lite; letters 12, Red PETG Lite
+- Settings: same as keycap plates 2–4
+- Changed since the last print with these spools: nothing (spool 11 untangled by the owner after plate 4)
+- What happened: started by the owner from the printer's screen at 23:22 (no recording: "NOT recording" push). Halfway push 02:00. M25 swap stop 04:20 (printcam pushed "Print ended (pause)", issue 22); the owner loaded red and resumed at 09:00 (4 h 40 min wait overnight). Finished 09:33 (printer: 5 h 27 min printing). No camera. Not written down at the time: recorded on 2026-12-04 from printcam's pushes.
+- Result: complete according to the printer; owner's count to come.
+- What worked: the keycap file again; the long overnight wait at the swap stop did not spoil the letters as far as the printer can tell.
+- What did not: no recording, no camera (issue 20).
+- Photos, recording, logs: none
+
+### 2026-12-03 23:22 – 2026-12-04 01:36 — C KIDS clicker housings, 25 blue v2 (started from the screen) — cancelled at 19 %
+- File: `keyclicker_housings_25_blue_petg_v2.gcode`; spool: a new blue PETG spool (the owner bought one; blue 13 was used up), details to add to FILAMENTS.md
+- What happened: started from the printer's screen 23:22, no recording; cancelled at 19 % at 01:36. Reason not known (not written down at the time; recorded on 2026-12-04 from printcam's pushes). Three "Print ended (ready)" pushes 01:41–01:45 while the printer was reset.
+- Result: cancelled; plate lost.
+
+### 2026-12-04 01:47–10:32 — C KIDS clicker housings, 25 blue v2 plate 6 (started from the screen) — complete per the printer
+- File: `keyclicker_housings_25_blue_petg_v2.gcode`; spool: the new blue spool
+- Settings: same as blue housing plates 1–4 (100 % speed: it took the usual 8 h 41 min)
+- What happened: restarted from the screen at 01:47 after the cancelled run; Halfway push 07:32, Finished 10:32 (8 h 41 min). No camera, no recording. Recorded on 2026-12-04 from printcam's pushes.
+- Result: complete according to the printer; owner's count to come.
+- Photos, recording, logs: none
