@@ -171,3 +171,9 @@ Problems that have been seen but not yet fixed. When one is fixed, move the fix 
 - **Seen:** 2026-12-02, keycap plate 4, at about 80 % (21:19): the filament tangled and the plate was ruined; cancelled by the owner.
 - **Cause:** not yet known (a crossed loop on the spool from a loose end after an unload is the usual cause). No camera, so it was not caught early.
 - **Next step:** when unloading, keep the loose end clipped into the spool's edge hole; before the next prints on spool 11, unwind a few turns and check for crossed loops.
+
+## 24. A part sliced floating above the bed (strike box lid, 2026-12-05)
+- **Seen:** the L-shaped lid's flange stuck out 1.8 mm past its front face; flipped for printing, only the flange edge touched the plate and the 70 × 55 mm panel printed in mid-air. Owner spotted it; cancelled at 27 %. No cameras that print.
+- **Cause:** no check that each part's big flat face is on the bed; step 27's layer preview was not looked at layer by layer (only a 3D render of the whole plate).
+- **Fix to make:** add to step 27: for every part, check the first layer covers its intended bottom face (compare first-layer area with the part's footprint, or render layer 1 alone), and scan the STL for downward-facing areas above the bed. `designs/door_box/wall_box.py` now asserts the panel is a flat plate on the bed and reports downward area.
+

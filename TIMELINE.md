@@ -581,3 +581,17 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - What happened: restarted from the screen at 01:47 after the cancelled run; Halfway push 07:32, Finished 10:32 (8 h 41 min). No camera, no recording. Recorded on 2026-12-04 from printcam's pushes.
 - Result: complete according to the printer; owner's count to come.
 - Photos, recording, logs: none
+
+### 2026-12-05 22:31 – ~23:55 — Strike electronics box v1 (box + L-shaped lid) — FAILED, cancelled by Claude at 27 % (layer 13/159)
+- File: `prints/strike_box_v1_white_petg11.gcode` (box 70 × 56 × 32 on its back + L-shaped lid; 1 h 33 min estimate, 31.2 g)
+- Spool: 11, White PETG Lite (Slic3D); off the printer about 2 days (the blue housing plates ran in between), so printed as-is
+- Settings: "0.20mm Housing plate v2 @AD5M" + "White PETG Slic3D plate v2 (AD5M)": 240 °C / bed 75, PA 0.05, 0.20 mm layers, 3 walls, 15 % infill, retraction 1.2 mm @ 45 with 3 mm wipe, lift 0.8, travel accel 4000, scarf seam at the back, no brim, no skirt, prime pad (prime_pad.py), thumbnail added
+- Changed since the last print with this spool: first non-keycap print on it
+- What happened: the owner chose to print with **no cameras** (both phones off: phone 1 IP Webcam stopped, phone 2 off Wi-Fi), so the nozzle, purge line and first layer were not checked on camera; nozzle brushed by the owner at 190 °C before the green light. Sent 22:31. The owner reported it failing: the lid's front panel was printing in mid-air. Claude cancelled over the network at 27 % (status went to "cancel").
+- Cause: **design error by Claude.** The lid's top flange ran 1.8 mm past the lid's front face, so after flipping the lid for printing only the flange's thin edge touched the bed and the whole 70 × 55 mm panel started 1.8 mm above it. Neither the STL check nor the plate render was used to look for parts not sitting on the bed; the 3D render showed the flange standing up and the problem was missed.
+- Result: failed; plate scrapped.
+- What worked: the box itself (on its back) was printing normally per the owner.
+- What did not: lid floating; no cameras for the whole print.
+- Fix: redesigned as v3 (`designs/door_box/wall_box.py`): closed 5-sided box + one flat 2 mm front panel printed flat beside it; the top-wall strip that would have bridged in the air removed; a check that the panel is one flat plate on the bed, and a scan for downward faces above the bed (only the 1.2 mm groove ledges remain). New file `prints/strike_box_v3_white_petg11.gcode` (1 h 26 min, 36.9 g). Open issue 24.
+- Photos, recording, logs: recording "Strike box v1 - white PETG Lite 11" (no video, phones off), marked failed
+
