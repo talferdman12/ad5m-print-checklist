@@ -619,5 +619,9 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - File: `keycaps_ckids_raised_35_v2_RED_letters.gcode`. Started 01:22, started again from the screen at 02:15 (no recording of its own). Halfway 04:00, M25 swap stop 06:20, resumed 11:16 (about 5 h wait at the stop), Finished 11:49 (5 h 27 min printing). No camera. Recorded on 2026-12-06 from printcam's pushes.
 - Result: complete according to the printer; letter colour and count to come.
 
-### 2026-12-06 12:50 — C KIDS keycap plate 7: 35 raised caps — printing
-- Sent by me over the network after the owner asked for "another keycap print" (an attempt from the screen at 12:40 had ended at once). The upload took about 5 minutes (slow network to the printer). 240 / 75 °C and layer 2 at 12:57. Swap alert running; letter colour chosen at the stop. Entry to be completed when it finishes.
+### 2026-12-06 12:50 — C KIDS keycap plate 7: 35 raised caps — complete per the printer
+- Sent by me over the network after the owner asked for "another keycap print" (an attempt from the screen at 12:40 had ended at once). The upload took about 5 minutes (slow network to the printer). 240 / 75 °C and layer 2 at 12:57.
+- Halfway push 15:29. M25 colour-swap stop at 84 % at 17:49 (swap push sent 17:50); resumed 19:27 (about 1 h 38 min wait); finished 20:01, 5 h 27 min printing. Letter colour not reported to me.
+- Recording auto-stopped at 21:19 (time limit, before I marked it); marked ok afterwards. Both cameras still off (issue 20), so nothing seen: result is the printer's word only, owner's count pending.
+- At 23:12 the printer was busy at 220 °C nozzle, bed off, no file: someone using the screen (filament load/unload likely); left alone, platform not cleared by me.
+- My swap watcher only noticed the end at 23:12, not at 20:01: after a finish the state stayed BUILDING-like for it until the screen was used. Lesson: also check 8898 `/detail` status `completed` in that watcher (watch_print.sh already does).

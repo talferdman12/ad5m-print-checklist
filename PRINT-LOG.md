@@ -70,3 +70,4 @@ One row per print, newest at the bottom. Read the last few rows before step 1. T
 | 2026-12-05 | C KIDS keycap plate (screen) | White 11 | Same | Cancelled at 12 % (21:33), reason not recorded | none |
 | 2026-12-05 | Strike electronics box v3 (another session) | Slic3D PETG Lite White (11) | See that session's record | Complete per the printer 2026-12-06 01:17, 1 h 27 min | none |
 | 2026-12-06 | C KIDS keycap plate 6, 35 caps (screen) | White 11 + letter colour at the stop | Same | Complete per the printer 11:49 (about 5 h wait at the swap); not seen | none |
+| 2026-12-06 | C KIDS keycap plate 7, 35 caps (sent by me) | White 11 + letter colour at the stop | Same as keycap plates 2–6 | Complete per the printer 20:01 (swap 17:49, resumed 19:27); not seen | none |
