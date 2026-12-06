@@ -595,3 +595,29 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - Fix: redesigned as v3 (`designs/door_box/wall_box.py`): closed 5-sided box + one flat 2 mm front panel printed flat beside it; the top-wall strip that would have bridged in the air removed; a check that the panel is one flat plate on the bed, and a scan for downward faces above the bed (only the 1.2 mm groove ledges remain). New file `prints/strike_box_v3_white_petg11.gcode` (1 h 26 min, 36.9 g). Open issue 24.
 - Photos, recording, logs: recording "Strike box v1 - white PETG Lite 11" (no video, phones off), marked failed
 
+### 2026-12-04 10:57–19:44 — C KIDS clicker housings, 25 v2 (colour as loaded, likely blue) plate 7 — complete per the printer
+- File: `keyclicker_housings_25_blue_petg_v2.gcode` (the red and blue files have identical moves; only the colour label differs). Sent by me over the network after the owner asked for "another bases print".
+- What happened: sent 10:57; homing, bed to 75 °C, measuring at 140 °C, 240 °C and layer 2 at 11:05 (checked with the new stall alarm). Halfway 16:42, Finished 19:44 (8 h 41 min). No camera.
+- Result: complete according to the printer; colour and count to come from the owner.
+
+### 2026-12-04 23:42 – 2026-12-05 08:29 — C KIDS clicker housings, 25 v2 plate 8 (from the screen) — complete per the printer
+- File: `keyclicker_housings_25_blue_petg_v2.gcode`; started from the printer's screen, no recording. Halfway 05:27, Finished 08:29 (8 h 41 min). Recorded on 2026-12-06 from printcam's pushes.
+- Result: complete according to the printer; colour and count to come.
+
+### 2026-12-05 12:15–18:00 — C KIDS keycap plate 5: 35 raised caps (from the screen) — complete per the printer
+- File: `keycaps_ckids_raised_35_v2_RED_letters.gcode` (same moves as the BLUE letters file; the letter colour is whatever was loaded at the stop). An earlier start at 12:12 ended at once.
+- What happened: M25 swap stop 17:15, resumed 17:28, Finished 18:00 (5 h 27 min printing). No camera, no recording. Recorded on 2026-12-06 from printcam's pushes.
+- Result: complete according to the printer; letter colour and count to come.
+
+### 2026-12-05 20:31–21:33 — C KIDS keycap plate (from the screen) — cancelled at 12 %
+- Started from the screen 20:31, cancelled 21:33 at 12 %. Reason not recorded. The printer then went to the strike box prints (another session).
+
+### 2026-12-05 23:45 – 2026-12-06 01:17 — Strike electronics box v3 (white PETG 11) — complete per the printer (another session's print)
+- Sent by the door-lock session (recording "Strike box v3 - white PETG Lite 11"). Halfway 00:44, Finished 01:17 (1 h 27 min). Details and result belong to that session's record; noted here so the run is not missing.
+
+### 2026-12-06 01:22 / 02:15 – 11:49 — C KIDS keycap plate 6: 35 raised caps — complete per the printer
+- File: `keycaps_ckids_raised_35_v2_RED_letters.gcode`. Started 01:22, started again from the screen at 02:15 (no recording of its own). Halfway 04:00, M25 swap stop 06:20, resumed 11:16 (about 5 h wait at the stop), Finished 11:49 (5 h 27 min printing). No camera. Recorded on 2026-12-06 from printcam's pushes.
+- Result: complete according to the printer; letter colour and count to come.
+
+### 2026-12-06 12:50 — C KIDS keycap plate 7: 35 raised caps — printing
+- Sent by me over the network after the owner asked for "another keycap print" (an attempt from the screen at 12:40 had ended at once). The upload took about 5 minutes (slow network to the printer). 240 / 75 °C and layer 2 at 12:57. Swap alert running; letter colour chosen at the stop. Entry to be completed when it finishes.

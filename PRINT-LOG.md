@@ -64,3 +64,9 @@ One row per print, newest at the bottom. Read the last few rows before step 1. T
 | 2026-12-03 | C KIDS clicker housings 25 blue v2, from the screen | New blue PETG spool | Same as blue plates 1–4 | Cancelled at 19 % (01:36), reason not recorded | none |
 | 2026-12-04 | C KIDS clicker housings 25 blue v2 plate 6, from the screen | New blue PETG spool | Same as blue plates 1–4 | Complete per the printer 10:32, 8 h 41 min; not seen, count to come | none |
 | 2026-12-05 | Strike electronics box v1: box + L-shaped lid (`strike_box_v1_white_petg11.gcode`) | Slic3D PETG Lite White (11) | Housing plate v2 settings, 240/75, no brim, prime pad | **Failed:** lid printed 1.8 mm in the air (design error); cancelled at 27 %; no cameras | 24 |
+| 2026-12-04 | C KIDS clicker housings 25 v2 plate 7 (network) | Colour as loaded (likely blue) | Same as housing plates 1–4 | Complete per the printer 19:44, 8 h 41 min; not seen | none |
+| 2026-12-04 | C KIDS clicker housings 25 v2 plate 8 (screen) | Colour as loaded | Same | Complete per the printer 2026-12-05 08:29, 8 h 41 min; not seen | none |
+| 2026-12-05 | C KIDS keycap plate 5, 35 caps (screen) | White 11 + letter colour at the stop | Same as keycap plates 2–4 | Complete per the printer 18:00; not seen | none |
+| 2026-12-05 | C KIDS keycap plate (screen) | White 11 | Same | Cancelled at 12 % (21:33), reason not recorded | none |
+| 2026-12-05 | Strike electronics box v3 (another session) | Slic3D PETG Lite White (11) | See that session's record | Complete per the printer 2026-12-06 01:17, 1 h 27 min | none |
+| 2026-12-06 | C KIDS keycap plate 6, 35 caps (screen) | White 11 + letter colour at the stop | Same | Complete per the printer 11:49 (about 5 h wait at the swap); not seen | none |
