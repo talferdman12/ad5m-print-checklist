@@ -655,3 +655,13 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - What worked: the 0.24 doorbell profile came in 4 min under its estimate; waiting for the Finished push before clearing.
 - What did not: no cameras (issue 20), so no first-layer check, no watcher and no photo.
 - Photos, recording, logs: none from cameras; recording 20261208-180126 (ok, empty).
+
+### 2026-12-08 21:19–22:46 — Doorbell v9.2 wall bracket + mic backplate (black PETG 6) — complete per the printer, not yet seen
+- File: `prints/doorbell_v9_bracket_micplate_black_petg6.gcode` from `designs/door_box/stl/pill_bracket.stl` (4 mm plate, 2 screw blocks 14 mm tall with M3 insert holes, slots for the old box's 2 wall screws, cable notch over the old wall hole) + `pill_mic_backplate.stl` (1.6 mm strap with 2 feet).
+- Spool: 6, Black PETG Keytek, on the printer for the previous print (body plate, finished 21:14).
+- Settings: "0.20mm Housing plate v2 @AD5M" (small-part speeds, step 22: outer 60, inner/infill 100, top 80, gap 50, accel 4000 / outer 2000) + "Black PETG Keytek plate v2 (AD5M)": 240/75, retraction 1.2 @ 45, 3 mm wipe, lift 0.8 (the filament values override the process's 0.8 / 2 / 0.4, checked in the file), no brim, no skirt, prime pad, thumbnail. Estimate 1 h 24 min, 33 g.
+- What happened: green light from the owner straight after the body ("green light start next print asap!!!"), no photo of the body first. Cameras offline (issue 20). Upload 21:19:22 accepted first time; preview stored (70 layers); Started push 21:19:50; halfway push 22:04; at 22:30 the owner asked whether it could stop early (plate and mic strap were done at layer 20/70): no, layers 21–70 are the two screw blocks that hold the body's M3 inserts. Finished 22:46 (1 h 23 min); Finished push 22:46:28, then recording stopped (ok) and the completed screen cleared.
+- Result: complete per the printer. Not seen; the owner checks the old-screw slots against the wall and the backplate against the mic board.
+- What worked: Housing plate v2 profile for a plate mixing a big flat part and a small part; waiting for the Finished push before clearing.
+- What did not: no cameras, no photos.
+- Photos, recording, logs: recording 20261208-211919 (ok, empty).
