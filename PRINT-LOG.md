@@ -80,3 +80,4 @@ One row per print, newest at the bottom. Read the last few rows before step 1. T
 | 2026-12-10 | Unknown `20261210092436_4317a51b.3mf` (slicer direct) | unknown | unknown | Complete per the printer 13:20, 50 min | — |
 | 2026-12-11 | Unknown `20261210205103_2ac7a2d6.3mf` (slicer direct) | unknown | unknown | Complete per the printer 00:15, 19 min | — |
 | 2026-12-13 | Unknown `20261213090405_52bdf906.3mf` (slicer direct) | unknown | unknown | Complete per the printer 12:38, 29 min | — |
+| 2026-12-14 | Airless honeycomb ball 75 mm `airless_ball_75mm_green_tpu14.gcode` | 14 green TPU 95A | 230 °C / 45 °C | Complete per the printer 05:21, 6 h 26 min; owner reported very stringy at layer 104; in-hand check pending | 26 |
