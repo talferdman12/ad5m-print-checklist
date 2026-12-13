@@ -665,3 +665,16 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - What worked: Housing plate v2 profile for a plate mixing a big flat part and a small part; waiting for the Finished push before clearing.
 - What did not: no cameras, no photos.
 - Photos, recording, logs: recording 20261208-211919 (ok, empty).
+
+### 2026-12-10 00:43–08:56 — Triceratops head 94 % (marble PLA 8) — complete per the printer, not recorded by its session
+- File: `prints/triceratops_head_94pct_q018_marble_pla8.gcode`, sent through .52 (preview stored, recording on) by another session; a screen start at 00:39 came first and ended at once. Printing 8 h 10 min.
+- Result: complete per the printer (Finished push 08:56). Not seen; no cameras (issue 20). Settings and outcome to be filled in from that session or the owner.
+
+### 2026-12-10 12:26–13:20 — Unknown print `20261210092436_4317a51b.3mf` (slicer direct to the printer) — complete per the printer
+- Sent straight to the printer (no .52 preview, no recording), 50 min. Model, spool and result unknown; found later in printcam's pushes.
+
+### 2026-12-10 23:55 – 2026-12-11 00:15 — Unknown print `20261210205103_2ac7a2d6.3mf` (slicer direct) — complete per the printer
+- Same as above: 19 min, no preview, no recording. Model, spool and result unknown.
+
+### 2026-12-13 12:05–12:38 — Unknown print `20261213090405_52bdf906.3mf` (slicer direct) — complete per the printer
+- 29 min, no preview, no recording (two screen starts at 11:54 and 11:57 ended at once first). Model, spool and result unknown.

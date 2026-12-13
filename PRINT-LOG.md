@@ -76,3 +76,7 @@ One row per print, newest at the bottom. Read the last few rows before step 1. T
 | 2026-12-08 | Doorbell v9 camera check disc (`doorbell_v9_camera_check_blue_petg13.gcode`) | Slic3D PETG Lite Blue (13) | Housing plate v2 + Blue plate v2, 240/75, no brim, prime pad | Complete per the printer 17:32, 14½ min; no cameras; fit to be tried | 25 |
 | 2026-12-08 | Doorbell v9.2 body 66 mm + 2 board clamps (`doorbell_v9_body_plate_black_petg6.gcode`) | Keytek Black PETG (6), ~10 days out, not dried (owner's choice) | 0.24mm Doorbell final + Black plate v2, 240/75, no brim, prime pad | Complete per the printer 21:14, 3 h 7 min; no cameras; not yet seen | 20 |
 | 2026-12-08 | Doorbell v9.2 wall bracket + mic backplate (`doorbell_v9_bracket_micplate_black_petg6.gcode`) | Keytek Black PETG (6) | Housing plate v2 + Black plate v2, 240/75, no brim, prime pad | Complete per the printer 22:46, 1 h 23 min; no cameras; not yet seen | 20 |
+| 2026-12-10 | Triceratops head 94 % (`triceratops_head_94pct_q018_marble_pla8.gcode`, another session) | Marble PLA (8) | see that session | Complete per the printer 08:56, 8 h 10 min; not seen | — |
+| 2026-12-10 | Unknown `20261210092436_4317a51b.3mf` (slicer direct) | unknown | unknown | Complete per the printer 13:20, 50 min | — |
+| 2026-12-11 | Unknown `20261210205103_2ac7a2d6.3mf` (slicer direct) | unknown | unknown | Complete per the printer 00:15, 19 min | — |
+| 2026-12-13 | Unknown `20261213090405_52bdf906.3mf` (slicer direct) | unknown | unknown | Complete per the printer 12:38, 29 min | — |
