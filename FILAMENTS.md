@@ -23,9 +23,11 @@ Printing temperatures come from the Material Table at the bottom of README.md, u
 | 11 | PETG | PETG Lite (TL6447) | White | Slic3D (Jaycar) | 1 kg | 230–260 °C | 65 °C, 8 h | Opened 2026-11-26 (raised keycap test) |
 | 12 | PETG | PETG Lite (TL6448) | Red | Slic3D (Jaycar) | 1 kg | 230–260 °C | 65 °C, 8 h | Opened 2026-11-26 (raised keycap letters); on the printer since |
 | 13 | PETG | PETG Lite | Blue | Slic3D (Jaycar) | 1 kg | 230–260 °C | 65 °C, 8 h | Opened 2026-11-26 (first print: clicker housing); used again for raised keycap letters 2026-11-26 11:17; on the printer since |
+| 14 | TPU 95A | TPU 95A (Jaycar TL6529) | Green | Elegoo | 1 kg | 220–240 °C | 70 °C, 8 h | New 2026-12-13, vacuum-sealed; first print: 75 mm airless ball |
 
 ## Notes on particular spools
 
+- **Green TPU 95A Elegoo (14):** first TPU on this printer (2026-12-13). Starting settings from research (Flashforge TPU 95A datasheet tested on the AD5M at 230 °C, bed 40 °C, retraction 0.3–1 mm; Elegoo 220–240 °C, bed 30–50 °C, 20–30 mm/s, up to 60 with direct drive; Prusa: flexible supports need about 0.3 mm gap; airless balls are retraction torture tests, keep z-hop low): profiles "Green TPU 95A Elegoo (AD5M)" + "0.20mm TPU ball @AD5M": 230 °C, bed 45 °C, fan 50–80 % (100 on overhangs, off on layer 1), flow cap 4 mm³/s, outer wall 35 mm/s, inner 40, first layer 20, retraction 0.8 mm at 25 mm/s (push back 20), 2 mm wipe, z-hop 0.2, avoid crossing walls on, pressure advance off (untested). Start code purge lines slowed to about 3 mm³/s (F900). Glue stick as a release layer. Load gently; loosen the extruder spring if it clicks or kinks.
 - **Silk PLA tri-colour (4):** the colour shifts along the spool, so a print changes colour by itself. Shinier when the outer walls are printed slowly.
 - **Neon green PLA (7):** starved and jammed at 205 °C; a file from the previous owner printed it perfectly at 220 °C. Use 220 °C until a temperature test says otherwise (open issue 8).
 - **Orange PETG (9):** use the settings that printed clean. Only the first three rows changed between the failed try and the clean one; everything else was the same.

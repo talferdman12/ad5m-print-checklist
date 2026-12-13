@@ -678,3 +678,8 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 
 ### 2026-12-13 12:05–12:38 — Unknown print `20261213090405_52bdf906.3mf` (slicer direct) — complete per the printer
 - 29 min, no preview, no recording (two screen starts at 11:54 and 11:57 ended at once first). Model, spool and result unknown.
+
+### 2026-12-13 22:51 — Airless honeycomb ball 75 mm, green TPU 95A (spool 14) — printing
+- File: `prints/airless_ball_75mm_green_tpu14.gcode` from `designs/handball/tennis_ball_tpu.py 1.16` (the Nov 22 tennis ball scaled 1.16: 75.4 mm, shell 2.78 mm, struts 1.39 mm, 642 cells; cradle gap 0.30 mm for TPU, bottom flat 1.0 mm). 372 layers, 27.7 g, estimate 6 h 57 min.
+- Spool: 14, Elegoo TPU 95A green, new. Owner asked for it "as big as possible" by 7 am, then asked for research first; settings in FILAMENTS.md (spool 14 note). Sizes tried: 65 mm 5 h 14 min, 73 mm 6 h 33 min, 78 mm 8 h 11 min.
+- Green light 22:51 (TPU loaded, plate washed with glue stick). Sent 22:51:45 to .52, preview stored (372 layers). Recording failed: recorder disk I/O error (issue 26). Cameras off (issue 20). Entry to be completed.
