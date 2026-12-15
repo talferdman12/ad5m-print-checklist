@@ -81,3 +81,4 @@ One row per print, newest at the bottom. Read the last few rows before step 1. T
 | 2026-12-11 | Unknown `20261210205103_2ac7a2d6.3mf` (slicer direct) | unknown | unknown | Complete per the printer 00:15, 19 min | — |
 | 2026-12-13 | Unknown `20261213090405_52bdf906.3mf` (slicer direct) | unknown | unknown | Complete per the printer 12:38, 29 min | — |
 | 2026-12-14 | Airless honeycomb ball 75 mm `airless_ball_75mm_green_tpu14.gcode` | 14 green TPU 95A | 230 °C / 45 °C | Complete per the printer 05:21, 6 h 26 min; owner reported very stringy at layer 104; in-hand check pending | 26 |
+| 2026-12-15 | One-piece TPU clog 107 % (about men's 10½) `croc_clog_107_green_tpu14.gcode` | 14 green TPU 95A (not dried) | 225/45 °C, z-hop off, retraction 1.1, 0.28 mm, organic tree supports, 5 mm brim, 4 mm³/s; 17 h 29 min, 252 g | Printing (sent 22:38) | None: phones off, recorder disk failed |

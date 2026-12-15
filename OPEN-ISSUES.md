@@ -155,6 +155,7 @@ Problems that have been seen but not yet fixed. When one is fixed, move the fix 
 - **2026-11-29/30 overnight (blue housing plate 3):** worse: drops at 01:20 (50 s), 01:26 (30 s), 02:21–02:32, and from 04:11 to the end of the print (06:04 and after). At 06:04 the phone answered ping again but IP Webcam refused connections, so the app had stopped, not just Wi-Fi. No finish picture. The watcher now waits 5 minutes before a camera push (short drops no longer wake the owner).
 - **2026-11-30 (blue housing plate 4):** phone 1 stayed off all day (IP Webcam stopped, phone on Wi-Fi), phone 2 too: a whole 8 h 41 min print with no camera, no first layer check and no finish photo. Needs the phone fixed before the next print.
 - **2026-11-30/12-01 (blue housing plate 5):** a third print in a row with no camera at all (IP Webcam still stopped on phone 1, phone 2 off the network).
+- **2026-12-13 and 2026-12-15 (TPU ball, TPU clog):** both phones off the network (no ping at .75 or .76). The 17 h clog printed with no camera at all.
 
 ## 21. Spool ran out mid-print and the printer carried on with no plastic
 - **Seen:** 2026-11-30/12-01, blue housing plate 5 (spool 13, Blue PETG Lite). The spool ran out partway; the printer printed the rest in the air, reported the job "completed" at 03:09 and never paused. All 25 housings wasted.
@@ -185,4 +186,9 @@ Problems that have been seen but not yet fixed. When one is fixed, move the fix 
 ## 26. Recorder disk failed: no recordings (2026-12-13)
 - **Seen:** 22:51, airless TPU ball. `ff.py rec start` answered "/mnt/store is not mounted"; on cortex `/mnt/store` (/dev/sda1, ext4) is mounted with the `shutdown` flag and reading it gives Input/output error. printcam also failed to save its state. The upload and the 3D preview still worked. Cameras were off anyway (issue 20).
 - **Also:** the agent sent the print in the same command as `rec start` and did not check `"recording": true` first (step 34 says do not start the print without the recorder).
+- **2026-12-15 (TPU clog):** still failing: `/mnt/store` mounted with `shutdown`, reading it gives Input/output error, `rec status` says store_mounted false. Printed without a recording on the owner's green light (phones were off too). printcam's store could be moved to cortex's main disk (41 GB free) as a stopgap; not done.
 - **Next step:** owner to check the disk on cortex (`dmesg`, fsck, cable/drive health) before anything else is written to it; Frigate media sits on a separate disk below it (/mnt/store/frigate-media, someone else's). Always check the rec start reply before sending.
+
+## 27. Checklist has no TPU settings, and step 21's travel lift conflicts with TPU (2026-12-15)
+- **Seen:** preparing the TPU clog. The Material Table has no TPU row (no cleaning temperature, no pressure advance) and the Moisture Table has no TPU row, so step 8 and step 10 could not be followed as written; values came from spool 14's note in FILAMENTS.md. Step 21 asks for a 0.8 mm lift on every travel, but the TPU ball's strings were put down partly to z-hop, so the clog ran with z-hop off.
+- **Next step:** after the clog comes off, add a TPU row to both tables from what the ball and the clog show (temperature, retraction, z-hop, flow cap, drying), and say in step 21 when the lift is left off (one large part, stringy material).
