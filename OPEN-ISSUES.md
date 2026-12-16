@@ -192,3 +192,11 @@ Problems that have been seen but not yet fixed. When one is fixed, move the fix 
 ## 27. Checklist has no TPU settings, and step 21's travel lift conflicts with TPU (2026-12-15)
 - **Seen:** preparing the TPU clog. The Material Table has no TPU row (no cleaning temperature, no pressure advance) and the Moisture Table has no TPU row, so step 8 and step 10 could not be followed as written; values came from spool 14's note in FILAMENTS.md. Step 21 asks for a 0.8 mm lift on every travel, but the TPU ball's strings were put down partly to z-hop, so the clog ran with z-hop off.
 - **Next step:** after the clog comes off, add a TPU row to both tables from what the ball and the clog show (temperature, retraction, z-hop, flow cap, drying), and say in step 21 when the lift is left off (one large part, stringy material).
+
+## 28. TPU clog: hairy, drooped patches on unsupported overhangs (2026-12-16)
+- **Seen:** shoe 1 (`croc_clog_107_green_tpu14.gcode`): whiskery, drooped surface along the outside where the upper meets the sole edge, and inside the heel collar. Owner's photos `prints/records/photos/20261216_tpu_clog1_*`.
+- **Settings in use:** 0.28 mm layers, 2 walls, tree supports only below 30° from flat, overhang walls 8–30 mm/s, fan 50–80 % (100 % from 25 % overhang), 225 °C.
+- **Cause:** about 200 cm² of wall faces down at 30–50° from flat with no support; each 0.28 mm layer steps out about 0.4 mm, so the outer line hangs in the air and TPU droops.
+- **Tried for shoe 2:** supports to 35° (27.7 h), 40° (30.7 h), 50° (34.7 h) and 0.24 mm layers (24.5 h) all cost far more time, so not used. Shoe 2 runs overhang walls reversed on odd layers, extra loops on overhangs, full fan from 10 % overhang, fully-hanging walls at 6 mm/s and 220 °C, for about 15 min more. Compare the same patches on both shoes.
+- **Real fix if still bad:** variable layer height (thin layers only in the 30–50° bands) from the slicer window, or a different split of the shoe.
+

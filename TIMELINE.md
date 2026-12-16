@@ -687,7 +687,7 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - 05:21: printer says complete, 372/372 layers, 6 h 26 min printing (estimate 6 h 57 min). printcam Finished push sent 05:21:35 (HA). Plate state cleared 05:22. No picture before removal (cameras off). Not yet checked in hand: whether it came off the cradle, roundness, how much stringing, whether any cell tore. Entry to be completed with the owner's report.
 - Next TPU print: z-hop off, nozzle about 222 °C, retraction a little longer (1.0–1.2 mm), dry the spool first, consider fewer and larger cells. Clean strings with a quick moving heat-gun pass.
 
-### 2026-12-15 22:38– — One-piece TPU clog (CrocsL1.stl at 107 %, about men's US 10½), green TPU 95A (spool 14) — printing
+### 2026-12-15 22:38–2026-12-16 15:59 — One-piece TPU clog (CrocsL1.stl at 107 %, about men's US 10½), green TPU 95A (spool 14) — OK, hairy patches on unsupported overhangs
 - File: `prints/croc_clog_107_green_tpu14.gcode` from `designs/shoe/slice_clog.py` (owner's `designs/shoe/CrocsL1.stl`, scaled 1.07 and turned to lean into the bed's corner: 210.2 × 206.1 × 217.0 mm; 303 mm long outside, about 283 mm inside, fits a foot up to about 275 mm). `cut_heel.py` cuts 4 mm off the heel tip so it stands on a flat 462 mm² patch instead of a 5 mm spot. 761 layers, estimate 17 h 29 min, 251.8 g. Viewer: artifact "One-piece TPU clog".
 - Owner asked for "the biggest shoe we can print in one print, as fast as you would go safely". A true size 12 (about 316 mm) cannot fit in one piece.
 - Spool: 14, Elegoo TPU 95A green, opened 2026-12-13, left out on the printer since the ball (about 1.5 days), not dried (owner chose to print now). About 970 g left (estimate from the ball, not weighed; job 252 g).
@@ -698,3 +698,9 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - Green light 22:37 from the owner, "no cameras": both phones off the network (issue 20) and the recorder's disk still failing (issue 26), so no recording, no nozzle-tip check on camera, no first-layer watch and no camera watcher. Owner checks the first layer by eye.
 - 22:38:24 sent to .52, printer answered Success; 22:39:17 printcam stored the preview (761 layers).
 - 22:39:44 printcam Started push sent (HA). Step 36: bed reached 45 °C by 22:40:30; nozzle held at 140 °C through homing and bed measuring (22:41–22:44); target went to 225 °C only at 22:44:11, after the measuring, and the nozzle reached 225 °C by about 22:45.
+- 08:26 halfway push (layer 398/761), 15:59 printcam Finished push: 17 h 13 min (estimate 17 h 29 min). The owner cleared the plate before 19:08; no picture before removal (no cameras).
+- Result (owner, 2026-12-16 with two photos): "printed great" apart from hairy, drooped patches: along the outside where the upper meets the sole edge, and on the inside of the heel collar near the vents. Strings much better than the ball.
+- Cause (overhang map of the print orientation, `prints/records/photos/20261216_tpu_clog1_overhang_map.png`): the patches are walls that face down at 30–50° from flat while printing (about 200 cm²; supports start only below 30°, which covered about 50 cm²). At 0.28 mm layers each layer steps out about 0.4 mm there, a whole line width in the air, and the TPU droops into whiskers.
+- What worked: one piece at 303 mm, 4 mm heel cut gave a stable stand, organic trees came off, z-hop off with 1.1 mm retraction and 225 °C cut the stringing, 4 mm³/s fed with no trouble for 17 h, glue stick released.
+- What did not: the unsupported 30–50° overhangs (issue 28). Not dried; no cameras or recording.
+- Photos: `prints/records/photos/20261216_tpu_clog1_hairy_outer_edge.jpg`, `..._hairy_inside_heel.jpg` (owner's). No recording (issue 26).
