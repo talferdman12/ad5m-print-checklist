@@ -704,3 +704,11 @@ Entries up to 2026-11-21 morning were written afterwards (2026-11-21) from PRINT
 - What worked: one piece at 303 mm, 4 mm heel cut gave a stable stand, organic trees came off, z-hop off with 1.1 mm retraction and 225 °C cut the stringing, 4 mm³/s fed with no trouble for 17 h, glue stick released.
 - What did not: the unsupported 30–50° overhangs (issue 28). Not dried; no cameras or recording.
 - Photos: `prints/records/photos/20261216_tpu_clog1_hairy_outer_edge.jpg`, `..._hairy_inside_heel.jpg` (owner's). No recording (issue 26).
+
+### 2026-12-16 19:14– — One-piece TPU clog, shoe 2 (mirror of shoe 1), green TPU 95A (spool 14) — printing
+- File: `prints/croc_clog_107_mirror_green_tpu14.gcode` from `designs/shoe/slice_clog.py --mirror --name croc_clog_107_mirror_green_tpu14` (shoe 1 mirrored left-right in the print's X, same 210.2 × 206.1 × 217.0 mm box, same 4 mm heel cut). Estimate 17 h 34 min, 249.4 g; shoe 1 ran 16 min under its estimate.
+- Spool: 14, left out on the printer since 2026-12-13 (3 days), not dried. About 715 g left by estimate (1 kg − ball 27.7 g − shoe 1 about 252 g − purges), not weighed; job 249 g.
+- Settings: as shoe 1 except: nozzle 220 °C (was 225); overhang walls reversed on odd layers (`overhang_reverse`), extra loops on overhangs (`extra_perimeters_on_overhangs`), full fan from 10 % overhang (was 25 %), fully-hanging walls 6 mm/s and ¾-hanging 10 mm/s (were 8 and 12). Prime pad, thumbnail, start code with TPU-slowed purge as before.
+- Why: issue 28 (hairy patches on unsupported 30–50° overhangs). Supporting them would cost 10–17 h (support to 35°: 27.7 h; 40°: 30.7 h; 50°: 34.7 h; 0.24 mm layers: 24.5 h); the owner asked for a fix only if it kept the same print time.
+- Step 28 checks: 140 °C until after the 5 × 5 bed measurement, 220 °C after the park, purge slowed, wipe present, bed 45 °C throughout, nothing past ±110 mm, retraction 1.1 mm, no travel Z lifts (layers 20–22), overhang settings present in the file, thumbnail present.
+- Green light 19:13 from the owner, "no cameras" (both phones still off the network, issue 20; recorder disk still failing, issue 26). 19:14:40 sent to .52, printer answered Success.
